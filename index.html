@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOGO Offer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="title-line">
+        <span>YAY! It’s BOGO</span>
+    </div>    
+
+    <div class="offer-box active" onclick="selectBox(this)">
+      <div class="offer-header">
+        <div class="offer-header-radio">
+            <input type="radio" name="unit" checked />
+            <div class="first-unit">
+                <span class="unit">1 Unit</span>
+                <span class="discount">10% Off</span></br>
+                <span class="desc">Standard Price</span>
+            </div>
+        </div>
+        <div>
+            <span class="price">$10.00 USD </br>  <span class="old-price">$24.00 USD</span></span>
+        </div>    
+      </div>
+      <div class="options">
+        <div class="option-container">
+            <div style="text-align: center;"><p>Size</p>
+            <div class="option-row">
+            <span>#1</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            <div class="option-row">
+            <span>#2</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            </div>
+            <div><p>Colour</p>
+            <div class="option-row">
+            <select>
+                <option default>Black</option>
+                <option>Colour</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            <div class="option-row">
+            <select>
+                <option default>Colour</option>
+                <option>Black</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="offer-box" onclick="selectBox(this)">
+        <div class="badge">MOST POPULAR</div>
+      <div class="offer-header">
+        <div class="offer-header-radio">
+            <input type="radio" name="unit" checked />
+            <div class="first-unit">
+                <span class="unit">2 Unit</span>
+                <span class="discount">20% Off</span></br>
+                <span class="desc">Standard Price</span>
+            </div>
+        </div>
+        <div>
+            <span class="price">$18.00 USD </br>  <span class="old-price">$24.00 USD</span></span>
+        </div>    
+      </div>
+      <div class="options">
+        <div class="option-container">
+            <div style="text-align: center;"><p>Size</p>
+            <div class="option-row">
+            <span>#1</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            <div class="option-row">
+            <span>#2</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            </div>
+            <div><p>Colour</p>
+            <div class="option-row">
+            <select>
+                <option default>Black</option>
+                <option>Colour</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            <div class="option-row">
+            <select>
+                <option default>Colour</option>
+                <option>Black</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offer-box" onclick="selectBox(this)">
+      <div class="offer-header">
+        <div class="offer-header-radio">
+            <input type="radio" name="unit" checked />
+            <div class="first-unit">
+                <span class="unit">3 Unit</span>
+                <span class="discount">30% Off</span></br>
+            </div>
+        </div>
+        <div>
+            <span class="price">$24.00 USD </br>  <span class="old-price">$24.00 USD</span></span>
+        </div>    
+      </div>
+      <div class="options">
+        <div class="option-container">
+            <div style="text-align: center;"><p>Size</p>
+            <div class="option-row">
+            <span>#1</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            <div class="option-row">
+            <span>#2</span>
+            <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+            </select>
+            </div>
+
+            </div>
+            <div><p>Colour</p>
+            <div class="option-row">
+            <select>
+                <option default>Black</option>
+                <option>Colour</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            <div class="option-row">
+            <select>
+                <option default>Colour</option>
+                <option>Black</option>
+                <option>Red</option>
+                <option>Blue</option>
+            </select>
+            </div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="summary">
+      <p class="delivery">Free Delivery</p>
+      <p class="total">Total: <strong>$18.00 USD</strong></p>
+    </div>
+
+    <button class="add-to-cart">+ Add to Cart</button>
+    <p class="footer">@ Powered by Pumper</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
